@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "928660043240",
+    "firebase_url": "https://squarecomputers-c8d02-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "squarecomputers-c8d02",
+    "storage_bucket": "squarecomputers-c8d02.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928660043240:android:2d125548e901b17fe1e05d",
+        "android_client_info": {
+          "package_name": "com.ecom.squarecomputers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmZSHMXmwIUWOVPyXxvUyhvtBafEvWz20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
